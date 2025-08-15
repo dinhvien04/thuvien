@@ -1,0 +1,371 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Toàn bộ trang */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f4f6f9;
+    padding: 20px;
+    color: #333;
+    display: block;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+/* Tiêu đề chung */
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    width: 100%;
+    text-align: left;
+}
+
+/* Tiêu đề căn giữa chỉ cho trang sửa */
+h2.tieu-de-sua {
+    text-align: center;
+}
+
+/* NAV menu */
+nav {
+    background-color: #4682B4;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+nav a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Thanh chứa nút thêm */
+.action-bar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+/* Button */
+a.btn, button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    margin: 5px 10px 5px 0;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+a.btn:hover, button:hover {
+    background-color: #1d4ed8;
+}
+a.btn.xoa {
+    background-color: #dc2626;
+}
+a.btn.xoa:hover {
+    background-color: #b91c1c;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+}
+th {
+    background-color: #2563eb;
+    color: white;
+}
+tr:hover {
+    background-color: #f0f8ff;
+}
+
+/* Form */
+form {
+    max-width: 500px;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+form input[type="text"],
+form input[type="number"],
+form input[type="email"],
+form input[type="date"],
+form input[type="file"],
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button {
+    width: 100%;
+}
+
+/* Thông báo */
+div.thongbao {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- ✅ Giao diện cho trang "Xem người mượn" và "Xem phiếu mượn" --- */
+.view-box {
+    background-color: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 25px 30px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+}
+
+.view-box .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ccc;
+}
+.view-box .row:last-child {
+    border-bottom: none;
+}
+
+.view-box .label {
+    font-weight: bold;
+    color: #333;
+    width: 40%;
+}
+.view-box .value {
+    width: 55%;
+    text-align: right;
+    color: #444;
+}
+
+a.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+a.back-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* --- ✅ Giao diện cho thanh tìm kiếm --- */
+.form-wrapper {
+    background: none;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.form-tim-kiem {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+form.form-tim-kiem {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    margin: 0;
+}
+
+
+.input-tim-kiem {
+    width: 200px;               /* ✅ Giảm xuống cho đủ chỗ */
+    padding: 6px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+
+
+.btn-tim {  /* nút tìm */
+    padding: 0;                /* Bỏ padding */
+    font-size: 14px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto;               /* Độ rộng tự co theo chữ */
+    height: 28px;              /* Chiều cao vừa phải */
+    line-height: 28px;         /* Căn giữa chữ theo chiều dọc */
+    padding: 0 8px;            /* Một chút padding ngang cho thoáng */
+    transition: background-color 0.3s ease;
+}
+
+
+.btn-tim:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+    th, td {
+        padding: 10px;
+        text-align: right;
+    }
+    td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: bold;
+        color: #555;
+    }
+    form {
+        width: 100%;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .action-bar {
+        justify-content: center;
+    }
+}
+/* Căn giữa trang sửa sách */
+.wrapper-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-center-box {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Tiêu đề căn giữa trong form */
+.form-content h2.tieu-de-sua {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+/* --- ✅ Giao diện riêng cho trang tra_sach.php --- */
+.tra-container {
+    padding: 30px 25px;
+    background: #fff;
+    width: 320px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    margin: auto;
+}
+
+.tra-container h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.tra-container select,
+.tra-container input[type="submit"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.tra-container select:focus,
+.tra-container input[type="submit"]:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+.tra-container input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tra-container input[type="submit"]:hover {
+    background-color: #1e40af;
+}
+
+.tra-container .message {
+    margin-top: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.tra-container .success {
+    color: #16a34a;
+}
+
+.tra-container .error {
+    color: #dc2626;
+}
+/* --- ✅ Căn giữa khung chọn phiếu mượn của tra_sach.php --- */
+.tra-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.form-buttons button,
+.form-buttons .back-btn {
+    width: 100%;
+    text-align: center;
+}
+
+
+
